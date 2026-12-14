@@ -1,0 +1,12 @@
+fr Paris 10 0
+fr.m Paris 5 0
+fr Paris 2 0
+fr Tour_Eiffel 8 0
+fr.m Tour_Eiffel 2 0
+fr Victor_Hugo 4 0
+en Paris 100 0
+fr Utilisateur:Alice 50 0
+fr - 99 0
+fr Mauvais invalide 0
+fr Negatif -1 0
+ligne incorrecte
